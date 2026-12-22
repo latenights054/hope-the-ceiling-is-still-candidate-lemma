@@ -1,0 +1,114 @@
+{
+  "schema": "hope.public-source-fingerprints.v1",
+  "status": "FINGERPRINT_ONLY_PRIVATE_SOURCES",
+  "sources": {
+    "cycl3": {
+      "address": "fingerprint://estate/cycl3",
+      "bytes": 2652,
+      "sha256": "b3b5ee36ebda04eb9bb2f35c51c20cc8213fc4523eb317b4e2cb9d4285628b58",
+      "original_record_bundled": false
+    },
+    "hope14": {
+      "address": "fingerprint://estate/hope14",
+      "bytes": 6186,
+      "sha256": "c932fcfe52de80ae2a156590dd475bfb9c48b32b9ac1ada191583880192a19b1",
+      "original_record_bundled": false
+    },
+    "hope14_counts": {
+      "address": "fingerprint://estate/hope14_counts",
+      "bytes": 2699,
+      "sha256": "f00518ca316596d9ad1c2fd99e117bbe6e64bd1c8fb5c9f42a2bcd7851c2f995",
+      "original_record_bundled": false
+    },
+    "hope14_readme": {
+      "address": "fingerprint://estate/hope14_readme",
+      "bytes": 5054,
+      "sha256": "c7a5889756aebc4d951f697c417b45e8b25f9d673d4917093389941edc69ddcd",
+      "original_record_bundled": false
+    },
+    "hope16": {
+      "address": "fingerprint://estate/hope16",
+      "bytes": 2339,
+      "sha256": "598071f292eac9f13446e3b22f7b52c4d9726451f7d08fc11890ea6c1e18da3e",
+      "original_record_bundled": false
+    },
+    "hope_court": {
+      "address": "fingerprint://estate/hope_court",
+      "bytes": 6092,
+      "sha256": "6799c85a4986017f79ef87ad65a04afdfcb6ccece0c15e761d2e00fb4f09407e",
+      "original_record_bundled": false
+    },
+    "interactive": {
+      "address": "fingerprint://estate/interactive",
+      "bytes": 765,
+      "sha256": "dcf1dab5955632d85047e77c726b734d155f616d505d66391a5d854f2b5bb246",
+      "original_record_bundled": false
+    },
+    "inventory": {
+      "address": "fingerprint://estate/inventory",
+      "bytes": 11803,
+      "sha256": "11c39eadf894fa0a26a679c28ccc38a2511b0f87d29a27ec16df2706f06c416b",
+      "original_record_bundled": false
+    },
+    "positive": {
+      "address": "fingerprint://estate/positive",
+      "bytes": 2424,
+      "sha256": "0485b85d24090891c156a565a8b0654bb81f834e60e310cd3f8743269ebdaf0c",
+      "original_record_bundled": false
+    },
+    "q4_t207": {
+      "address": "fingerprint://estate/q4_t207",
+      "bytes": 4559,
+      "sha256": "949b5e945969e922a559487cc93ae195dd65f4ef9ed15d0c4847184909f3f38a",
+      "original_record_bundled": false
+    },
+    "q5": {
+      "address": "fingerprint://estate/q5",
+      "bytes": 1576,
+      "sha256": "f0bd5da3f48dff8d6006e46897c60b69d63ae12999be237343402cbe3233ebaf",
+      "original_record_bundled": false
+    },
+    "reentry": {
+      "address": "fingerprint://estate/reentry",
+      "bytes": 2147,
+      "sha256": "02af25956046772363d63dd270f357ffe5991e043c0ea8f4e9a73ae04baa7ba0",
+      "original_record_bundled": false
+    },
+    "runtime": {
+      "address": "fingerprint://estate/runtime",
+      "bytes": 3239,
+      "sha256": "d1bffdcd3259a0907e26d0c3fab35f4e8494526c47f83a14bc7035dbab6b56f7",
+      "original_record_bundled": false
+    },
+    "token": {
+      "address": "fingerprint://estate/token",
+      "bytes": 5824,
+      "sha256": "97ef44f726020549e7271e9bfc74733e1b01d4e4997dc5ff1dd6a8d5a1926a2c",
+      "original_record_bundled": false
+    },
+    "v2": {
+      "address": "fingerprint://estate/v2",
+      "bytes": 6862,
+      "sha256": "3c7f7d0b1b205b6e8cc65db35333913c9eb674482312edfa172a3d22411b12d5",
+      "original_record_bundled": false
+    },
+    "w5": {
+      "address": "fingerprint://estate/w5",
+      "bytes": 7546,
+      "sha256": "7aaf94a196bf15db87a12dd6ef07956704c933ba7de5cbe31f95e2ae74772160",
+      "original_record_bundled": false
+    },
+    "w6": {
+      "address": "fingerprint://estate/w6",
+      "bytes": 7281,
+      "sha256": "b46e9fc957f175328d4b7ea640a686223afea0fea44e9a63ced1faae9d4928ee",
+      "original_record_bundled": false
+    },
+    "w8": {
+      "address": "fingerprint://estate/w8",
+      "bytes": 5987,
+      "sha256": "b22463a363e3489b0d69d23345ee22a44ddabe4701fc1d1b2b703e3574223495",
+      "original_record_bundled": false
+    }
+  }
+}

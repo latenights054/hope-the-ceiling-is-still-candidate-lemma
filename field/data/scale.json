@@ -1,0 +1,1071 @@
+{
+  "cards": [
+    {
+      "boundary": "Signed-port/background ABI repairs are mandatory; novelty remains unchecked.",
+      "id": "sis_cycl3",
+      "kind": "universal-subclass",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "sealed manifests",
+          "meaning": "The integration Court bound eighteen producer/Court manifests.",
+          "value": 18
+        },
+        {
+          "kind": "evidence",
+          "label": "manifest entries",
+          "meaning": "Every declared artifact entry was byte-clean.",
+          "value": 156
+        },
+        {
+          "kind": "evidence",
+          "label": "isolated replays",
+          "meaning": "All isolated replays exited zero with deterministic outputs.",
+          "value": 8
+        }
+      ],
+      "motif": "cycle",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        10,
+        11,
+        12,
+        13,
+        17,
+        19
+      ],
+      "source_ids": [
+        "cycl3"
+      ],
+      "statement": "Every finite simple connected cyclomatic-three graph has full all-count homogeneous symbolic SIS orbit rigidity.",
+      "status": "PROVED_FOR_SUBCLASS",
+      "tier": "high",
+      "title": "SIS rigidity through cyclomatic three"
+    },
+    {
+      "boundary": "MIMO two-tap FIR only; no irreducibility, stationarity or arbitrary transfer-function widening.",
+      "id": "positive_realization",
+      "kind": "exact-dimension",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "positive minimum",
+          "meaning": "Exact dimension for nonnegative realization.",
+          "value": "2r"
+        },
+        {
+          "kind": "evidence",
+          "label": "row-stochastic minimum",
+          "meaning": "One extra dimension is necessary and sufficient.",
+          "value": "2r+1"
+        }
+      ],
+      "motif": "door",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        17,
+        19,
+        33,
+        34
+      ],
+      "source_ids": [
+        "positive"
+      ],
+      "statement": "For H0=P,H1=sP,Hk=0, minimum positive dimension is 2r and minimum row-stochastic-A dimension is 2r+1.",
+      "status": "PROVED_FOR_SUBCLASS",
+      "tier": "high",
+      "title": "Exact positive and stochastic realization cost"
+    },
+    {
+      "boundary": "Pure rotation stabilizer and cycle-core pairs only; multi-reflection quotients remain separate.",
+      "id": "token_rotation",
+      "kind": "uniform-family",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "controlled pair states",
+          "meaning": "Held-out exact replay states.",
+          "value": 7133
+        },
+        {
+          "kind": "evidence",
+          "label": "held-out parameter cases",
+          "meaning": "All replayed with zero failures.",
+          "value": 10
+        }
+      ],
+      "motif": "cycle",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        10,
+        11,
+        12,
+        21
+      ],
+      "source_ids": [
+        "token"
+      ],
+      "statement": "For pure-rotation decorated cycles, stable colour refinement on the two-token graph equals the unordered rotation-orbit partition.",
+      "status": "PROVED_FOR_SUBCLASS",
+      "tier": "high",
+      "title": "All-order decorated-cycle two-token theorem"
+    },
+    {
+      "boundary": "Fixed Q4 object; generic linear rank, not a 401-block Markov chain or universal family theorem.",
+      "id": "q4_dark",
+      "kind": "hidden-mode",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "microstates",
+          "meaning": "Full Q4 configuration space.",
+          "value": 65536
+        },
+        {
+          "kind": "evidence",
+          "label": "strong/orbit blocks",
+          "meaning": "Exact terminal symbolic blocks.",
+          "value": 402
+        },
+        {
+          "kind": "evidence",
+          "label": "Krylov dimension",
+          "meaning": "Generic infected-count linear observability.",
+          "value": 401
+        },
+        {
+          "kind": "evidence",
+          "label": "dark support states",
+          "meaning": "Primitive integer lift support.",
+          "value": 1332
+        },
+        {
+          "kind": "evidence",
+          "label": "design strength",
+          "meaning": "All incidence sums through order seven vanish.",
+          "value": 7
+        }
+      ],
+      "motif": "ghost",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        5,
+        12,
+        17,
+        23
+      ],
+      "source_ids": [
+        "q4_t207",
+        "inventory"
+      ],
+      "statement": "A 1,332-state signed dark eigenmeasure is invisible to infected count and every incidence statistic through order seven.",
+      "status": "COMPUTATIONAL_CERTIFICATE",
+      "tier": "high",
+      "title": "Q4 dark observability"
+    },
+    {
+      "boundary": "Scoped benchmark; worst-case complexity remains cubic and this is runtime acceleration, not a theorem proof shortcut.",
+      "id": "hope_speed",
+      "kind": "runtime-acceleration",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "measured speedup",
+          "meaning": "Profile-to-pruned wall-time ratio.",
+          "value": "11.86–13.47×"
+        },
+        {
+          "kind": "evidence",
+          "label": "dense placements",
+          "meaning": "Largest deposited test-panel dense workload.",
+          "value": 43569498
+        },
+        {
+          "kind": "evidence",
+          "label": "test cases",
+          "meaning": "Exact winner decisions in the largest panel.",
+          "value": 2438
+        }
+      ],
+      "motif": "hinge",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        9,
+        13,
+        17
+      ],
+      "source_ids": [
+        "inventory",
+        "hope14",
+        "hope14_counts",
+        "hope14_readme"
+      ],
+      "statement": "Decision-directed lower bounds preserved every tested winner while pruning joint evaluation.",
+      "status": "COMPUTATIONAL_CERTIFICATE",
+      "tier": "high",
+      "title": "Output-directed exact winner compiler"
+    },
+    {
+      "boundary": "Instance-family separation, not a universal complexity theorem.",
+      "id": "evidence_necessity",
+      "kind": "complexity-separation",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "individually necessary",
+          "meaning": "Deposited evidence-necessity certificate.",
+          "value": "4,199 / 4,201"
+        },
+        {
+          "kind": "evidence",
+          "label": "panels",
+          "meaning": "Physical, stress and test interfaces were checked.",
+          "value": 3
+        }
+      ],
+      "motif": "garlic",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        5,
+        13,
+        17
+      ],
+      "source_ids": [
+        "inventory",
+        "hope16"
+      ],
+      "statement": "Almost every input was individually necessary while exact joint evaluation remained highly compressible.",
+      "status": "COMPUTATIONAL_CERTIFICATE",
+      "tier": "high",
+      "title": "Necessary evidence is not evaluation cost"
+    },
+    {
+      "boundary": "Fixed weighted top-k instance; not minimum physical observations or neurons.",
+      "id": "topk_reveal",
+      "kind": "query-reduction",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "reader calls",
+          "meaning": "Exact queue preserved with 60.4% fewer calls.",
+          "value": "16,152 → 6,389"
+        },
+        {
+          "kind": "evidence",
+          "label": "minimum revealed cells",
+          "meaning": "Exact rational instance minimum.",
+          "value": 4671
+        }
+      ],
+      "motif": "zero",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        5,
+        9,
+        13
+      ],
+      "source_ids": [
+        "inventory"
+      ],
+      "statement": "Interval retirement reproduced the identical queue with a provably minimal instance-specific reveal certificate.",
+      "status": "COMPUTATIONAL_CERTIFICATE",
+      "tier": "high",
+      "title": "Exact top-k reader reduction"
+    },
+    {
+      "boundary": "Fixed support/hyperplane family only; no improved c4 bound.",
+      "id": "w3072",
+      "kind": "barrier-theorem",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "Court checks",
+          "meaning": "All independent checks passed.",
+          "value": 16
+        },
+        {
+          "kind": "evidence",
+          "label": "contrast lower bound",
+          "meaning": "Exact positive lower bound on the unit square.",
+          "value": 5972
+        },
+        {
+          "kind": "evidence",
+          "label": "independent retunings",
+          "meaning": "All transverse gamma modes are blocked locally.",
+          "value": 6
+        }
+      ],
+      "motif": "wall",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        17,
+        25,
+        26,
+        27
+      ],
+      "source_ids": [
+        "w5"
+      ],
+      "statement": "The published Ramsey optimizer is a strict local minimum against six independent gamma retunings.",
+      "status": "PROVED_FOR_SUBCLASS",
+      "tier": "high",
+      "title": "W3072 fixed-pattern transverse convexity"
+    },
+    {
+      "boundary": "Finite six-vertex compiler plus conditional theorem; not all-n reconstruction.",
+      "id": "f3_quotient",
+      "kind": "quotient-compiler",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "singleton root quotients",
+          "meaning": "All unlabeled six-vertex roots.",
+          "value": "156 / 156"
+        },
+        {
+          "kind": "evidence",
+          "label": "token automorphisms",
+          "meaning": "Connected E]a? witness.",
+          "value": 16
+        },
+        {
+          "kind": "evidence",
+          "label": "latent Johnson relations",
+          "meaning": "Two coordinate systems, one root quotient.",
+          "value": 2
+        }
+      ],
+      "motif": "prism",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        11,
+        12,
+        17,
+        23
+      ],
+      "source_ids": [
+        "w6"
+      ],
+      "statement": "Injective token functors make every compatible Johnson embedding reconstruct one root isomorphism quotient.",
+      "status": "CONDITIONAL_THEOREM",
+      "tier": "high",
+      "title": "Three-token reconstruction without coordinate identity"
+    },
+    {
+      "boundary": "No q=5 threshold, Lyapunov contraction or graph-level computation-gap theorem.",
+      "id": "q5_potts",
+      "kind": "state-compiler",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "orbit invariants",
+          "meaning": "Power sums I2 through I5 are complete for one message.",
+          "value": 4
+        },
+        {
+          "kind": "evidence",
+          "label": "exact local deltas",
+          "meaning": "Merge, alignment and scalar-obstruction results.",
+          "value": 5
+        },
+        {
+          "kind": "evidence",
+          "label": "threshold claims",
+          "meaning": "The finite-d threshold remains open.",
+          "value": 0
+        }
+      ],
+      "motif": "null",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        17,
+        25,
+        35
+      ],
+      "source_ids": [
+        "q5"
+      ],
+      "statement": "I2,I3,I4,I5 recover one message orbit, while independent child-orbit quotients fail compositionally.",
+      "status": "EXACT_REDUCTION",
+      "tier": "high",
+      "title": "Five-state Potts state compiler and obstruction"
+    },
+    {
+      "boundary": "One d>1 stratum only; not the full dimension-six classification; novelty unchecked.",
+      "id": "crosspoly",
+      "kind": "finite-stratum",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "classification cascade",
+          "meaning": "Representations to subgroups to signed-permutation classes.",
+          "value": "96 → 24 → 3"
+        },
+        {
+          "kind": "evidence",
+          "label": "exact Fraction checks",
+          "meaning": "Independent Eq. (2.5) verification.",
+          "value": 384
+        },
+        {
+          "kind": "evidence",
+          "label": "strict margins",
+          "meaning": "Exact class admissibility slacks.",
+          "value": "1/4, 1/2, 3/4"
+        }
+      ],
+      "motif": "door",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        13,
+        17,
+        19,
+        34
+      ],
+      "source_ids": [
+        "w8"
+      ],
+      "statement": "The exact base-A p=4,a6=2 compiler classified every admissible extension into three non-Case1 classes.",
+      "status": "PROVED_FOR_SUBCLASS",
+      "tier": "high",
+      "title": "Dimension-six non-Case1 crosspolytopes"
+    },
+    {
+      "boundary": "The unrestricted Erdős 86 bounty remains open.",
+      "id": "e86_boundary",
+      "kind": "method-boundary",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "quadratic rule tuples",
+          "meaning": "Complete Q3 census.",
+          "value": 4096
+        },
+        {
+          "kind": "evidence",
+          "label": "C4-free tuples",
+          "meaning": "Every one passed the local-quarter checks.",
+          "value": 2902
+        },
+        {
+          "kind": "evidence",
+          "label": "cubic positive correlation",
+          "meaning": "Exact Q5 witness defeating the pairwise route.",
+          "value": "1/8"
+        }
+      ],
+      "motif": "wall",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        1,
+        17,
+        25,
+        26,
+        27,
+        34
+      ],
+      "source_ids": [
+        "w8"
+      ],
+      "statement": "Local-quarter conditions imply the quadratic density bound; an exact cubic witness kills the unchanged pairwise method.",
+      "status": "EXACT_REDUCTION",
+      "tier": "high",
+      "title": "E86 local-quarter boundary"
+    },
+    {
+      "boundary": "Private routing metadata; the 75-node schedulability target was not met.",
+      "id": "problem_universe",
+      "kind": "routing-infrastructure",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "curated problems",
+          "meaning": "Source-bound problem nodes.",
+          "value": 108
+        },
+        {
+          "kind": "evidence",
+          "label": "estate assets",
+          "meaning": "Motors, keys and results.",
+          "value": 52
+        },
+        {
+          "kind": "evidence",
+          "label": "controlled terms",
+          "meaning": "Typed vocabulary.",
+          "value": 1730
+        },
+        {
+          "kind": "evidence",
+          "label": "guarded pairs",
+          "meaning": "Every problem/asset pair received a receipt.",
+          "value": 5616
+        },
+        {
+          "kind": "evidence",
+          "label": "Wave4 candidate routes",
+          "meaning": "Pre-currentness private candidate count.",
+          "value": 44
+        },
+        {
+          "kind": "evidence",
+          "label": "post-currentness routes",
+          "meaning": "Current count after removing the solved Lee–Seo target.",
+          "value": 43
+        }
+      ],
+      "motif": "river",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        13,
+        17,
+        22,
+        28,
+        33,
+        34
+      ],
+      "source_ids": [
+        "v2",
+        "reentry"
+      ],
+      "statement": "A guarded source-bound carrier connects curated problems to theorem motors without silently authorizing equivalence.",
+      "status": "COMPUTATIONAL_CERTIFICATE",
+      "tier": "high",
+      "title": "Source-bound problem universe"
+    },
+    {
+      "boundary": "Copy-on-write routing update; not mathematical theorem promotion.",
+      "id": "selective_reentry",
+      "kind": "incremental-runtime",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "recomputed receipts",
+          "meaning": "Exactly the changed problem's motor edges.",
+          "value": 52
+        },
+        {
+          "kind": "evidence",
+          "label": "reused receipts",
+          "meaning": "99.1% retained byte-identically.",
+          "value": 5564
+        },
+        {
+          "kind": "evidence",
+          "label": "unaffected hash changes",
+          "meaning": "Every unrelated receipt stayed stable.",
+          "value": 0
+        }
+      ],
+      "motif": "bed",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        7,
+        8,
+        9,
+        28,
+        33,
+        34
+      ],
+      "source_ids": [
+        "reentry"
+      ],
+      "statement": "A later source closed one stale target and recomputed only its dependency slice.",
+      "status": "COMPUTATIONAL_CERTIFICATE",
+      "tier": "high",
+      "title": "Selective currentness reentry"
+    },
+    {
+      "boundary": "Extraction candidates are not theorems; poem remains source material, not authority.",
+      "id": "hope_cleanroom",
+      "kind": "source-compiler",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "sections",
+          "meaning": "Complete source structure.",
+          "value": 41
+        },
+        {
+          "kind": "evidence",
+          "label": "claim candidates",
+          "meaning": "Every candidate has source-span provenance.",
+          "value": 888
+        },
+        {
+          "kind": "evidence",
+          "label": "graph nodes",
+          "meaning": "Sections, claims, formulas and operators.",
+          "value": 1000
+        },
+        {
+          "kind": "evidence",
+          "label": "typed relations",
+          "meaning": "Deterministic extraction graph.",
+          "value": 1831
+        },
+        {
+          "kind": "evidence",
+          "label": "Court checks",
+          "meaning": "Core and runtime checks all passed.",
+          "value": 21
+        }
+      ],
+      "motif": "hope",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        14,
+        23,
+        28,
+        33,
+        34,
+        40
+      ],
+      "source_ids": [
+        "hope_court"
+      ],
+      "statement": "HOPE.md became a reconstructable claim/relation graph while seven scoped objects survived independent Court.",
+      "status": "COMPUTATIONAL_CERTIFICATE",
+      "tier": "high",
+      "title": "The poem compiled into a typed mathematical field"
+    },
+    {
+      "boundary": "Finite exact-linear prototype; no autonomous nonlinear sensor invention or universal math graph.",
+      "id": "living_kernel",
+      "kind": "runtime-kernel",
+      "metrics": [
+        {
+          "kind": "evidence",
+          "label": "hash-chained events",
+          "meaning": "Byte-identical replay.",
+          "value": 16
+        },
+        {
+          "kind": "evidence",
+          "label": "event types",
+          "meaning": "Complete earned runtime alphabet.",
+          "value": 8
+        },
+        {
+          "kind": "evidence",
+          "label": "decision cases",
+          "meaning": "Decode, one/two-sensor growth and refusal.",
+          "value": 4
+        },
+        {
+          "kind": "evidence",
+          "label": "unaffected hash drift",
+          "meaning": "Unrelated state stayed stable.",
+          "value": 0
+        }
+      ],
+      "motif": "again",
+      "poem_binding_authority": "EDITORIAL_ASSOCIATION_ONLY_NOT_ENTAILMENT",
+      "poem_sections": [
+        33,
+        34,
+        35,
+        40
+      ],
+      "source_ids": [
+        "runtime"
+      ],
+      "statement": "A hash-chained runtime executes DECODE/GROW/REFUSE, state split, safe projection and selective reentry.",
+      "status": "COMPUTATIONAL_CERTIFICATE",
+      "tier": "high",
+      "title": "Exact event-runtime kernel"
+    }
+  ],
+  "cascades": [
+    {
+      "card": "crosspoly",
+      "id": "crosspoly_cascade",
+      "labels": [
+        "representations",
+        "subgroups",
+        "classes"
+      ],
+      "meaning": "Each stage quotients the surviving extension representations by a stronger equivalence.",
+      "mode": "sequential_quotient",
+      "steps": [
+        96,
+        24,
+        3
+      ]
+    },
+    {
+      "card": "selective_reentry",
+      "id": "reentry_cascade",
+      "labels": [
+        "total receipts",
+        "recomputed",
+        "reused"
+      ],
+      "meaning": "The full receipt set partitions into recomputed and reused receipts: 52+5564=5616.",
+      "mode": "partition",
+      "steps": [
+        5616,
+        52,
+        5564
+      ]
+    },
+    {
+      "card": "q4_dark",
+      "id": "q4_cascade",
+      "labels": [
+        "microstates",
+        "strong blocks",
+        "observable dimension",
+        "dark support"
+      ],
+      "meaning": "Configuration count, quotient blocks, observable rank and dark support are simultaneous axes, not a monotone compression chain.",
+      "mode": "parallel_axes",
+      "steps": [
+        65536,
+        402,
+        401,
+        1332
+      ]
+    },
+    {
+      "card": "hope_cleanroom",
+      "id": "hope_cascade",
+      "labels": [
+        "sections",
+        "claims",
+        "nodes",
+        "relations",
+        "Court objects",
+        "runtime events"
+      ],
+      "meaning": "These count different layers of the compiled poem; they are not successive reductions of one population.",
+      "mode": "layer_counts",
+      "steps": [
+        41,
+        888,
+        1000,
+        1831,
+        7,
+        16
+      ]
+    },
+    {
+      "card": "e86_boundary",
+      "id": "e86_cascade",
+      "labels": [
+        "quadratic tuples",
+        "C4-free",
+        "local-quarter failures"
+      ],
+      "meaning": "The finite universe is filtered to C4-free rules, after which zero certificate failures were observed.",
+      "mode": "filter_then_failures",
+      "steps": [
+        4096,
+        2902,
+        0
+      ]
+    }
+  ],
+  "claim_ceiling": "Verified local scale objects only; workload is not theorem scope, proof compression is not runtime acceleration, and finite certificates are not universal results.",
+  "hammers": [
+    {
+      "activations": [
+        "sis_cycl3",
+        "q4_dark",
+        "f3_quotient"
+      ],
+      "id": "quotient_lumpability",
+      "meaning": "Replace labeled state explosion by exact decision-relevant orbit/quotient structure.",
+      "name": "Quotient + strong lumpability"
+    },
+    {
+      "activations": [
+        "token_rotation",
+        "sis_cycl3",
+        "f3_quotient"
+      ],
+      "id": "two_token",
+      "meaning": "Recover distance, phase or latent root structure from fixed-level dynamics.",
+      "name": "Two-token / first-hit operator"
+    },
+    {
+      "activations": [
+        "q4_dark",
+        "hope_cleanroom",
+        "living_kernel"
+      ],
+      "id": "rank_aperture",
+      "meaning": "Decide when to decode, grow the interface, or refuse.",
+      "name": "Rank aperture + blindness witness"
+    },
+    {
+      "activations": [
+        "w3072",
+        "crosspoly",
+        "e86_boundary"
+      ],
+      "id": "exact_pattern",
+      "meaning": "Turn large finite structure into exact polynomial/orbit certificates.",
+      "name": "Exact symbolic pattern compiler"
+    },
+    {
+      "activations": [
+        "problem_universe",
+        "selective_reentry"
+      ],
+      "id": "currentness_reentry",
+      "meaning": "Invalidate stale routes without rebuilding the world.",
+      "name": "Source currentness + selective reentry"
+    },
+    {
+      "activations": [
+        "hope_speed",
+        "evidence_necessity",
+        "topk_reveal"
+      ],
+      "id": "output_directed",
+      "meaning": "Certify the requested decision instead of evaluating every latent possibility.",
+      "name": "Output-directed certification"
+    },
+    {
+      "activations": [
+        "e86_boundary",
+        "f3_quotient",
+        "living_kernel"
+      ],
+      "id": "counterexample_birth",
+      "meaning": "Preserve the old theorem in its fibre and birth the missing distinction outside it.",
+      "name": "Counterexample-triggered state birth"
+    }
+  ],
+  "lineage_edges": [
+    {
+      "from": "q4_dark",
+      "label": "hidden mode → refusal witness",
+      "relation": "blindness_to_explicit_refusal",
+      "to": "living_kernel"
+    },
+    {
+      "from": "token_rotation",
+      "label": "token geometry → wider SIS families",
+      "relation": "operator_transfer",
+      "to": "sis_cycl3"
+    },
+    {
+      "from": "hope_speed",
+      "label": "runtime savings ≠ evidence deletion",
+      "relation": "complexity_axis_split",
+      "to": "evidence_necessity"
+    },
+    {
+      "from": "w3072",
+      "label": "barrier theorem returns to routing",
+      "relation": "negative_key",
+      "to": "problem_universe"
+    },
+    {
+      "from": "f3_quotient",
+      "label": "latent coordinates ≠ requested quotient",
+      "relation": "coordinate_answer_separation",
+      "to": "living_kernel"
+    },
+    {
+      "from": "crosspoly",
+      "label": "exact-order key → finite classification",
+      "relation": "theorem_activates_compiler",
+      "to": "problem_universe"
+    },
+    {
+      "from": "e86_boundary",
+      "label": "pairwise failure → higher-order state",
+      "relation": "counterexample_births_state",
+      "to": "living_kernel"
+    },
+    {
+      "from": "problem_universe",
+      "label": "new source → affected receipts only",
+      "relation": "source_update",
+      "to": "selective_reentry"
+    },
+    {
+      "from": "hope_cleanroom",
+      "label": "poem → mathematics → executable events",
+      "relation": "compilation",
+      "to": "living_kernel"
+    }
+  ],
+  "lineages": [
+    {
+      "from": "q4_dark",
+      "label": "hidden mode → refusal witness",
+      "relation": "blindness_to_explicit_refusal",
+      "to": "living_kernel"
+    },
+    {
+      "from": "token_rotation",
+      "label": "token geometry → wider SIS families",
+      "relation": "operator_transfer",
+      "to": "sis_cycl3"
+    },
+    {
+      "from": "hope_speed",
+      "label": "runtime savings ≠ evidence deletion",
+      "relation": "complexity_axis_split",
+      "to": "evidence_necessity"
+    },
+    {
+      "from": "w3072",
+      "label": "barrier theorem returns to routing",
+      "relation": "negative_key",
+      "to": "problem_universe"
+    },
+    {
+      "from": "f3_quotient",
+      "label": "latent coordinates ≠ requested quotient",
+      "relation": "coordinate_answer_separation",
+      "to": "living_kernel"
+    },
+    {
+      "from": "crosspoly",
+      "label": "exact-order key → finite classification",
+      "relation": "theorem_activates_compiler",
+      "to": "problem_universe"
+    },
+    {
+      "from": "e86_boundary",
+      "label": "pairwise failure → higher-order state",
+      "relation": "counterexample_births_state",
+      "to": "living_kernel"
+    },
+    {
+      "from": "problem_universe",
+      "label": "new source → affected receipts only",
+      "relation": "source_update",
+      "to": "selective_reentry"
+    },
+    {
+      "from": "hope_cleanroom",
+      "label": "poem → mathematics → executable events",
+      "relation": "compilation",
+      "to": "living_kernel"
+    }
+  ],
+  "schema": "hope.interactive.public-scale-evidence.v1",
+  "sources": {
+    "cycl3": {
+      "bytes": 2652,
+      "path": "fingerprint://estate/cycl3",
+      "sha256": "b3b5ee36ebda04eb9bb2f35c51c20cc8213fc4523eb317b4e2cb9d4285628b58",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "hope14": {
+      "bytes": 6186,
+      "path": "fingerprint://estate/hope14",
+      "sha256": "c932fcfe52de80ae2a156590dd475bfb9c48b32b9ac1ada191583880192a19b1",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "hope14_counts": {
+      "bytes": 2699,
+      "path": "fingerprint://estate/hope14_counts",
+      "sha256": "f00518ca316596d9ad1c2fd99e117bbe6e64bd1c8fb5c9f42a2bcd7851c2f995",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "hope14_readme": {
+      "bytes": 5054,
+      "path": "fingerprint://estate/hope14_readme",
+      "sha256": "c7a5889756aebc4d951f697c417b45e8b25f9d673d4917093389941edc69ddcd",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "hope16": {
+      "bytes": 2339,
+      "path": "fingerprint://estate/hope16",
+      "sha256": "598071f292eac9f13446e3b22f7b52c4d9726451f7d08fc11890ea6c1e18da3e",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "hope_court": {
+      "bytes": 6092,
+      "path": "fingerprint://estate/hope_court",
+      "sha256": "6799c85a4986017f79ef87ad65a04afdfcb6ccece0c15e761d2e00fb4f09407e",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "interactive": {
+      "bytes": 765,
+      "path": "fingerprint://estate/interactive",
+      "sha256": "dcf1dab5955632d85047e77c726b734d155f616d505d66391a5d854f2b5bb246",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "inventory": {
+      "bytes": 11803,
+      "path": "fingerprint://estate/inventory",
+      "sha256": "11c39eadf894fa0a26a679c28ccc38a2511b0f87d29a27ec16df2706f06c416b",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "positive": {
+      "bytes": 2424,
+      "path": "fingerprint://estate/positive",
+      "sha256": "0485b85d24090891c156a565a8b0654bb81f834e60e310cd3f8743269ebdaf0c",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "q4_t207": {
+      "bytes": 4559,
+      "path": "fingerprint://estate/q4_t207",
+      "sha256": "949b5e945969e922a559487cc93ae195dd65f4ef9ed15d0c4847184909f3f38a",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "q5": {
+      "bytes": 1576,
+      "path": "fingerprint://estate/q5",
+      "sha256": "f0bd5da3f48dff8d6006e46897c60b69d63ae12999be237343402cbe3233ebaf",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "reentry": {
+      "bytes": 2147,
+      "path": "fingerprint://estate/reentry",
+      "sha256": "02af25956046772363d63dd270f357ffe5991e043c0ea8f4e9a73ae04baa7ba0",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "runtime": {
+      "bytes": 3239,
+      "path": "fingerprint://estate/runtime",
+      "sha256": "d1bffdcd3259a0907e26d0c3fab35f4e8494526c47f83a14bc7035dbab6b56f7",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "token": {
+      "bytes": 5824,
+      "path": "fingerprint://estate/token",
+      "sha256": "97ef44f726020549e7271e9bfc74733e1b01d4e4997dc5ff1dd6a8d5a1926a2c",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "v2": {
+      "bytes": 6862,
+      "path": "fingerprint://estate/v2",
+      "sha256": "3c7f7d0b1b205b6e8cc65db35333913c9eb674482312edfa172a3d22411b12d5",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "w5": {
+      "bytes": 7546,
+      "path": "fingerprint://estate/w5",
+      "sha256": "7aaf94a196bf15db87a12dd6ef07956704c933ba7de5cbe31f95e2ae74772160",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "w6": {
+      "bytes": 7281,
+      "path": "fingerprint://estate/w6",
+      "sha256": "b46e9fc957f175328d4b7ea640a686223afea0fea44e9a63ced1faae9d4928ee",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    },
+    "w8": {
+      "bytes": 5987,
+      "path": "fingerprint://estate/w8",
+      "sha256": "b22463a363e3489b0d69d23345ee22a44ddabe4701fc1d1b2b703e3574223495",
+      "access": "FINGERPRINT_ONLY_PRIVATE_SOURCE"
+    }
+  },
+  "status": "PASS_SOURCE_BOUND",
+  "public_release": {
+    "private_paths_redacted": true,
+    "source_hashes_preserved": true,
+    "original_records_bundled": false
+  }
+}

@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the versioned release."
+title: "HOPE — an interactive epistemic artifact"
+version: "1.0.0-deep-field"
+date-released: "2026-12-22"
+authors:
+  - name: "latenights054"

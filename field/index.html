@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HOPE — an interactive poem, theorem field, and exact state-birth instrument.">
+  <meta name="color-scheme" content="dark">
+  <title>HOPE · The Ceiling Is Still Candidate Lemma</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23d8ff75'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='sans-serif' font-size='30' font-weight='700' fill='%2307100f'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./css/hope.css">
+  <link rel="stylesheet" href="./css/scale.css">
+<style>.public-return{position:fixed;right:1rem;bottom:1rem;z-index:80;padding:.55rem .78rem;border:1px solid rgba(184,255,88,.28);border-radius:999px;background:rgba(3,13,16,.82);color:#c8ff6a;font:600 .66rem/1 ui-monospace,monospace;letter-spacing:.1em;text-decoration:none}.public-return:focus-visible{outline:2px solid #c8ff6a}</style></head>
+<body data-app>
+  <a class="skip-link" href="#poem-reader">Enter the poem</a>
+  <canvas id="world-canvas" class="world-canvas" aria-hidden="true"></canvas>
+  <div class="atmosphere" aria-hidden="true"><div class="ceiling-line"></div><div class="river river-a"></div><div class="river river-b"></div><div class="grain"></div></div>
+
+  <header class="topbar" aria-label="HOPE controls">
+    <a class="wordmark" href="#threshold" aria-label="Return to HOPE"><span class="wordmark-mark">H</span><span>HOPE</span></a>
+    <div class="topbar-center" role="group" aria-label="Reading lens">
+      <span class="control-label">lens</span>
+      <button class="lens-button is-active" type="button" data-lens="all" aria-pressed="true">whole field</button>
+      <button class="lens-button" type="button" data-lens="smartass" aria-pressed="false">smartass</button>
+      <button class="lens-button" type="button" data-lens="dumbass" aria-pressed="false">dumbass</button>
+      <button class="lens-button" type="button" data-lens="notebook" aria-pressed="false">notebook</button>
+    </div>
+    <div class="topbar-actions">
+      <a class="scale-jump" href="#deep-field">deep field</a>
+      <button id="audio-toggle" class="icon-button" type="button" aria-pressed="false" aria-label="Enable generative sound"><span aria-hidden="true">◌</span><span class="button-word">sound</span></button>
+      <button id="command-open" class="icon-button" type="button" aria-haspopup="dialog" aria-controls="command-palette"><span class="keycap" aria-hidden="true">/</span><span class="button-word">find</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="threshold" class="hero full-bleed" aria-labelledby="hero-title">
+      <div class="hero-field" aria-hidden="true"><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span class="orbit orbit-three"></span></div>
+      <div class="hero-copy">
+        <p class="eyebrow">the ceiling is still</p>
+        <h1 id="hero-title" class="living-word" data-text="HOPE">HOPE</h1>
+        <p class="hero-subtitle">A poem carried through a mathematical cleanroom.<br>The letters stay. The reading moves.</p>
+        <div class="hero-status" aria-label="Project status"><span class="status-pill">41 sections</span><span class="status-pill">7 exact objects</span><span class="status-pill">1 living kernel</span></div>
+      </div>
+      <a class="descend" href="#motifs"><span>touch the river</span><span class="descend-line" aria-hidden="true"></span></a>
+    </section>
+
+    <section id="motifs" class="motif-section section-shell" aria-labelledby="motif-title">
+      <div class="section-heading"><p class="eyebrow">compiled address space</p><h2 id="motif-title">A word wakes a region.</h2><p>These are not summaries. They are keys into the poem’s relational field.</p></div>
+      <div class="motif-constellation" role="group" aria-label="Poem motifs">
+        <button type="button" class="motif" data-motif="door"><span>door</span><small>search space</small></button>
+        <button type="button" class="motif" data-motif="wall"><span>wall</span><small>failure surface</small></button>
+        <button type="button" class="motif" data-motif="river"><span>river</span><small>active trajectory</small></button>
+        <button type="button" class="motif" data-motif="bed"><span>bed</span><small>retained constraint</small></button>
+        <button type="button" class="motif" data-motif="zero"><span>zero</span><small>invariance</small></button>
+        <button type="button" class="motif" data-motif="garlic"><span>garlic</span><small>feature blindness</small></button>
+        <button type="button" class="motif" data-motif="ghost"><span>ghost</span><small>causal provenance</small></button>
+        <button type="button" class="motif" data-motif="flood"><span>flood</span><small>renewal ≠ inheritance</small></button>
+        <button type="button" class="motif" data-motif="cycle"><span>cycle</span><small>finite → theorem</small></button>
+        <button type="button" class="motif" data-motif="prism"><span>prism</span><small>theorem → transfer</small></button>
+        <button type="button" class="motif" data-motif="fresh"><span>fresh?</span><small>metacognitive gate</small></button>
+        <button type="button" class="motif" data-motif="null"><span>NULL</span><small>typed residue</small></button>
+        <button type="button" class="motif" data-motif="again"><span>again</span><small>new constraint</small></button>
+      </div>
+      <p id="motif-status" class="motif-status" aria-live="polite">Select a key to light its neighborhood.</p>
+    </section>
+
+    <section id="reading-room" class="reading-room" aria-labelledby="reader-title">
+      <header class="reading-header section-shell">
+        <div><p class="eyebrow">source field</p><h2 id="reader-title">The long object</h2></div>
+        <div class="reader-meta"><span id="reader-progress">section 0 / 40</span><span id="active-motif">all motifs awake</span></div>
+      </header>
+      <div class="reader-layout section-shell">
+        <nav class="section-nav" aria-label="Poem sections"><p class="rail-label">sections</p><ol id="section-nav"></ol></nav>
+        <article id="poem-reader" class="poem-reader" tabindex="-1" aria-label="HOPE poem" aria-busy="true"></article>
+        <aside class="topology-panel" aria-labelledby="topology-title">
+          <div class="panel-heading"><p class="eyebrow">relational weather</p><h3 id="topology-title">What the current line touches</h3></div>
+          <canvas id="topology-canvas" width="520" height="560" tabindex="0" aria-label="Interactive topology graph"></canvas>
+          <div id="node-inspector" class="node-inspector" aria-live="polite"><p>Hover, focus, or select a node.</p></div>
+          <div class="topology-legend" aria-label="Graph legend"><span><i class="legend-dot section-dot"></i>section</span><span><i class="legend-dot claim-dot"></i>claim</span><span><i class="legend-dot operator-dot"></i>operator</span><span><i class="legend-dot theorem-dot"></i>theorem</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="court" class="court-section full-bleed" aria-labelledby="court-title">
+      <div class="court-backdrop" aria-hidden="true"></div>
+      <div class="section-shell court-shell">
+        <div class="section-heading court-heading"><p class="eyebrow">what survived exact pressure</p><h2 id="court-title">Court of the sea</h2><p>The poem is source material. These objects earned independent mathematical status.</p></div>
+        <div id="theorem-cards" class="theorem-cards" aria-live="polite"><article class="theorem-card theorem-placeholder" aria-hidden="true"><span></span><span></span><span></span></article><article class="theorem-card theorem-placeholder" aria-hidden="true"><span></span><span></span><span></span></article><article class="theorem-card theorem-placeholder" aria-hidden="true"><span></span><span></span><span></span></article></div>
+        <div class="court-null"><p class="eyebrow">typed nulls remain load-bearing</p><p>No theorem says a “fresh?” prompt causes insight. No theorem requires separate smartass and dumbass agents. No recurring metaphor forces a single hidden generator.</p></div>
+      </div>
+    </section>
+
+    <section id="deep-field" class="scale-section full-bleed" aria-labelledby="scale-title">
+      <div class="scale-sky" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="section-shell scale-shell">
+        <header class="scale-heading">
+          <div><p class="eyebrow">the estate beneath the poem</p><h2 id="scale-title">What crossed the sea.</h2></div>
+          <p>Not a trophy wall. A typed field of theorems, certificates, operators, counterexamples and the work each one deleted from the future.</p>
+        </header>
+        <div id="scale-pulse" class="scale-pulse" aria-live="polite"><span>hydrating verified scale…</span></div>
+        <div id="scale-filters" class="scale-filters" role="group" aria-label="Filter mathematical field">
+          <button type="button" data-scale-filter="all" class="is-active" aria-pressed="true">whole field</button>
+          <button type="button" data-scale-filter="theorem" aria-pressed="false">theorems</button>
+          <button type="button" data-scale-filter="certificate" aria-pressed="false">certificates</button>
+          <button type="button" data-scale-filter="operator" aria-pressed="false">operators</button>
+          <button type="button" data-scale-filter="boundary" aria-pressed="false">boundaries</button>
+        </div>
+        <div class="scale-layout">
+          <section class="scale-cascade-panel" aria-labelledby="cascade-title"><p class="eyebrow">compression cascades</p><h3 id="cascade-title">The work became shallow.</h3><div id="scale-cascades"></div></section>
+          <section class="scale-map-panel" aria-labelledby="scale-map-title"><h3 id="scale-map-title" class="sr-only">Mathematical lineage map</h3><canvas id="scale-canvas" width="900" height="620" tabindex="0" aria-label="Interactive theorem, operator and counterexample lineage"></canvas><p class="scale-map-help">Select a light to inspect its scope and what it activated.</p></section>
+          <aside id="scale-inspector" class="scale-inspector" aria-live="polite"><p class="eyebrow">source-bound object</p><h3>The field is entering.</h3><p>Every number keeps its status, scope and local evidence pointer.</p></aside>
+        </div>
+        <section class="hammer-field" aria-labelledby="hammer-title"><div><p class="eyebrow">reusable machinery</p><h3 id="hammer-title">Hammers that left the drawer.</h3></div><div id="scale-hammers" class="hammer-grid"></div></section>
+      </div>
+    </section>
+
+    <section id="runtime" class="runtime-section section-shell" aria-labelledby="runtime-title">
+      <div class="section-heading"><p class="eyebrow">execution</p><h2 id="runtime-title">Birth the missing distinction.</h2><p>An exact finite-linear kernel: decode with what exists, grow the smallest permitted interface, or refuse with a blindness witness.</p></div>
+      <div class="runtime-grid">
+        <section class="instrument sandbox" aria-labelledby="sandbox-title">
+          <header class="instrument-header"><div><span class="instrument-index">01</span><h3 id="sandbox-title">DECODE / GROW / REFUSE</h3></div><label class="preset-label" for="sandbox-preset">world<select id="sandbox-preset" name="preset"><option value="decode">already decodable</option><option value="grow-one">one-sensor birth</option><option value="grow-two">two-sensor birth</option><option value="refuse">permitted interface blind</option></select></label></header>
+          <form id="statebirth-form" class="statebirth-form"><div class="matrix-stage"><div id="matrix-retained" class="matrix-box" aria-label="Retained readings matrix M"></div><span class="matrix-symbol" aria-hidden="true">+</span><div id="matrix-permitted" class="matrix-box" aria-label="Permitted sensors matrix D"></div><span class="matrix-symbol" aria-hidden="true">?</span><div id="matrix-query" class="matrix-box" aria-label="Requested query q"></div></div><button type="submit" class="run-button">run exact route</button></form>
+          <output id="sandbox-result" class="sandbox-result" aria-live="polite"><strong>waiting</strong><span>Choose a world and run the route.</span></output>
+        </section>
+        <section class="instrument replay" aria-labelledby="replay-title">
+          <header class="instrument-header"><div><span class="instrument-index">02</span><h3 id="replay-title">Event river</h3></div><button id="runtime-play" class="play-button" type="button" aria-pressed="false">play</button></header>
+          <div class="runtime-viz"><canvas id="runtime-canvas" width="760" height="300" aria-label="Runtime event graph"></canvas></div>
+          <label class="timeline-label" for="runtime-range"><span>event</span><span id="runtime-status">0 / 16</span></label>
+          <input id="runtime-range" type="range" min="0" max="16" value="0" step="1">
+          <ol id="event-ledger" class="event-ledger" aria-label="Runtime event ledger"></ol>
+        </section>
+      </div>
+      <div class="runtime-contract"><span>WITNESS</span><b>·</b><span>STATE_SPLIT</span><b>·</b><span>SAFE_PROJECTION</span><b>·</b><span>OPERATOR_INSTALL</span><b>·</b><span>SOURCE_UPDATE</span><b>·</b><span>SELECTIVE_REENTRY</span><b>·</b><span>REFUSE</span><b>·</b><span>NULL</span></div>
+    </section>
+
+    <section id="sea" class="sea-section full-bleed" aria-labelledby="sea-title"><div class="sea-horizon" aria-hidden="true"></div><div class="sea-copy"><p class="eyebrow">the open thing</p><h2 id="sea-title">No visible ceiling.</h2><p>This proves nothing.</p><p class="sea-again">Cool. Again.</p><a href="#threshold" class="return-link">return upstream</a></div></section>
+  </main>
+
+  <footer class="footer section-shell"><p><strong>HOPE</strong> · source text, mathematical cleanroom, executable linear kernel</p><p id="live-status" class="live-status" aria-live="polite">field dormant</p></footer>
+
+  <dialog id="command-palette" class="command-palette" aria-labelledby="command-title">
+    <form method="dialog" class="command-shell"><header><div><p class="eyebrow">address the field</p><h2 id="command-title">Find a section, motif, theorem, or event</h2></div><button class="dialog-close" value="close" aria-label="Close search">×</button></header><label class="command-label" for="command-input">Search</label><input id="command-input" type="search" autocomplete="off" placeholder="Try ‘garlic’, ‘reset’, ‘state birth’…"><div id="command-results" class="command-results" role="listbox" aria-live="polite"></div><p class="command-help"><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close</p></form>
+  </dialog>
+  <noscript><div class="noscript">The poem remains readable as source, but this instrument needs JavaScript to wake its topology.</div></noscript>
+  <script type="module" src="./js/app.js"></script>
+<a class="public-return" href="../">ART FIELD ↗</a></body>
+</html>

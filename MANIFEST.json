@@ -1,0 +1,183 @@
+{
+  "schema": "hope.public-release.manifest.v1",
+  "status": "PASS",
+  "entries": [
+    {
+      "path": ".gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": ".github/workflows/pages.yml",
+      "bytes": 785,
+      "sha256": "e9ad49eeb1f6b1540362b6495edb507695e8431baaaf2f1091d6ec2ae9a042c4"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "404.html",
+      "bytes": 256,
+      "sha256": "a1b6b6cdc7b9f992ec56aedfdb3a1700037eb213ad6945a1afd73bcdd0216cf4"
+    },
+    {
+      "path": "assets/hope-cleanroom.png",
+      "bytes": 367603,
+      "sha256": "6569b6cb84b35c6ed825331a89cb208402af3ecd95e212859b29f830dac8a648"
+    },
+    {
+      "path": "assets/hope-deep-field.png",
+      "bytes": 672826,
+      "sha256": "47d77e2ba2079a03da75ea9a036b4366fae87a13325ef82c2bd330fc50a80ae3"
+    },
+    {
+      "path": "AUTHORS.md",
+      "bytes": 460,
+      "sha256": "5990385b42f33bb43ec5e91f6d9ff0d27fc8ceb2450f99ed2965bdf16e369e63"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 241,
+      "sha256": "9ee549f213d0abceb92868f03a371ef077a9c64eee6c9efc5fe7886b1f609557"
+    },
+    {
+      "path": "evidence/EVIDENCE.json",
+      "bytes": 33151,
+      "sha256": "63421f36005ab50d4b7584739e31283195e0547ca6a49f18dbd87189c84aedbf"
+    },
+    {
+      "path": "evidence/PUBLIC_COURT.md",
+      "bytes": 341,
+      "sha256": "f8747eb0cac8b22e29b00262e498ae25125a189304130d356b65068307c6b97c"
+    },
+    {
+      "path": "evidence/SOURCE_FINGERPRINTS.json",
+      "bytes": 4122,
+      "sha256": "c879bcbe4473a21456ee674a74b35e552bb308ba93d540f6fd6d009324694f83"
+    },
+    {
+      "path": "field/css/hope.css",
+      "bytes": 23573,
+      "sha256": "e6060fec65400af01522fd9d1c96db31e0e9d28095f1bf178f701a207527e84e"
+    },
+    {
+      "path": "field/css/scale.css",
+      "bytes": 7475,
+      "sha256": "32ae2061b81672400c44987a64621d59dc157e46325e03281f81715a373a2abf"
+    },
+    {
+      "path": "field/data/scale.json",
+      "bytes": 33151,
+      "sha256": "63421f36005ab50d4b7584739e31283195e0547ca6a49f18dbd87189c84aedbf"
+    },
+    {
+      "path": "field/data/site-data.json",
+      "bytes": 1107241,
+      "sha256": "2b5bead337c0998a96c4a4f589a4cd9577d9677cafb2e3b1e262e7bb3c873c79"
+    },
+    {
+      "path": "field/index.html",
+      "bytes": 15422,
+      "sha256": "52d6388cbd49fdfb0ca936001aff7aa08b703f985b6dc9aafc308c225d819617"
+    },
+    {
+      "path": "field/js/app.js",
+      "bytes": 10507,
+      "sha256": "edb0d470c2b9ccbaadb6256c5cecfcbfa28ed6ea62538f0a821ef49616bf99f4"
+    },
+    {
+      "path": "field/js/audio.mjs",
+      "bytes": 1187,
+      "sha256": "fc669472ffe26f3214e6e6c388425468da25322c1043adb209930b6fdf077e95"
+    },
+    {
+      "path": "field/js/command-palette.mjs",
+      "bytes": 3303,
+      "sha256": "de3ebd5d8d7e3e8acf41db34502a46f682a99d72f3a4b9d801f4a4f9a4efa953"
+    },
+    {
+      "path": "field/js/math-engine.mjs",
+      "bytes": 6253,
+      "sha256": "da8078f0f69d468a283174d09e48d71a3c373bbc4411c4290d762dc43fb1ff4e"
+    },
+    {
+      "path": "field/js/roles.mjs",
+      "bytes": 1079,
+      "sha256": "a5e3d3abb436ef7849ad974c57a0e4afa07bae6a8bf65741e114a44ced8f654e"
+    },
+    {
+      "path": "field/js/runtime-replay.mjs",
+      "bytes": 4965,
+      "sha256": "467982672aa11a105bb91297dbd8573473cbbaf5aa5af6f3e342b434350961a7"
+    },
+    {
+      "path": "field/js/runtime.js",
+      "bytes": 7469,
+      "sha256": "f61b48bfca7696d1d25da86aaa22c3ada1701e2d43b6f3bbcd2656bf0378f6fe"
+    },
+    {
+      "path": "field/js/scale-field.mjs",
+      "bytes": 13067,
+      "sha256": "22c6b7b8e0c65435a43ab6f704130068ae9f813d8a0fbe3c16d1603d07036f01"
+    },
+    {
+      "path": "field/js/topology-engine.mjs",
+      "bytes": 8639,
+      "sha256": "b7ca94d6183c1ce30e072abb3720ca5dad4393f18970133237c17c5ecdefcd47"
+    },
+    {
+      "path": "index.html",
+      "bytes": 946688,
+      "sha256": "01846eac0387831ffdbe446fae3ac860133e37fd0bffacf43ee80397143bb8dd"
+    },
+    {
+      "path": "latent/sapling.txt",
+      "bytes": 960,
+      "sha256": "cba5fe752d96119a8c1bf4624fb6ee80f21a3dcfbbee7d6d1277af51d007bf9e"
+    },
+    {
+      "path": "LAUNCH.md",
+      "bytes": 593,
+      "sha256": "cc99dee44fabbcd219e04c720d91f562312ae871b680b2308d0b1b037f995dec"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 1403,
+      "sha256": "0bae762e92be7c9236a4ef2c650cb6794015a67eb3af2c8bb8bc164cb3bbc54e"
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "LICENSES/CC-BY-NC-SA-4.0.txt",
+      "bytes": 20850,
+      "sha256": "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 417,
+      "sha256": "0424b4a6df1bfc528d651af7539d33f4b2b3c6e797a91a18c93cfb30463610a8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1533,
+      "sha256": "4c7fc4528020f2a49c08810bf3ff5806aa6875a0254e554cb3783ca943b430d4"
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 25,
+      "sha256": "1cbdbc6504be7abe1267d01d7f565bfcfe5851ba3f6a3754d1d61c8f8a2c6aa3"
+    },
+    {
+      "path": "VERIFY_PUBLIC.py",
+      "bytes": 1196,
+      "sha256": "0adee3a31b58f0c3815dbc6109649ca01ca3b113069fca7a59b50a24d143f56f"
+    }
+  ],
+  "tree_algorithm": "sha256(path|bytes|sha256\\n, lexicographic path order)",
+  "tree_sha256": "ac0dd864a150ae9c9d443f882f1d0ecbc35e3d64155eeb21e4e38c273b6b41f9"
+}
